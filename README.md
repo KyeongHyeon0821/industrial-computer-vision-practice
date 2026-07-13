@@ -1,8 +1,8 @@
 # Industrial Computer Vision Practice
 
-Practice codes for the Industrial Computer Vision course.
+This repository contains practice codes completed during the **Industrial Computer Vision** course.
 
-The examples cover fundamental computer vision techniques including image enhancement, segmentation, feature extraction, image transformation, object detection, and camera calibration using OpenCV.
+The examples cover fundamental computer vision techniques using OpenCV, including image enhancement, segmentation, feature extraction, image transformation, object detection, and camera calibration.
 
 ## Contents
 
@@ -43,21 +43,22 @@ The examples cover fundamental computer vision techniques including image enhanc
 
 | GrabCut Segmentation | Scale-Invariant Keypoints |
 |:---:|:---:|
-| <img src="./images/result_grabcut_segmentation.png" width="420"> | <img src="./images/result_feature_detection.png" width="420"> |
+| <img src="./images/result_grabcut_segmentation.png" width="420"> | <img src="./images/result_scale_invariant_keypoints.png" width="420"> |
 
 | Panorama Stitching | HOG Pedestrian Detection |
 |:---:|:---:|
-| <img src="./images/result_panorama_stitching.png" width="420"> | <img src="./images/result_hog_detection.png" width="420"> |
+| <img src="./images/result_panorama_stitching.png" width="420"> | <img src="./images/result_hog_pedestrian_detection.png" width="420"> |
 
 ## Environment
 
 - Python 3.9
 - OpenCV
 - NumPy
+- SciPy
 - Matplotlib
 
 ## Notes
 
 - Examples are based on classroom exercises for the Industrial Computer Vision course.
 - Most examples were implemented using OpenCV.
-- Sample images and videos required for execution are included in the `data` directory.
+- Sample images and videos required to run the examples are included in the `data` directory.
